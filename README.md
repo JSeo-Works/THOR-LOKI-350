@@ -44,8 +44,8 @@ When we ordered and flight-tested our first project ([Valkyrie FSW-300](https://
 
 | Engineering Dimension | V1 Valkyrie FSW-300 (Field-Tested PA12) | V2 THOR-BWB-350A / LOKI-BWB-350B + BIFROST-X1 (Rev 7.4 / 2.4) |
 | :--- | :--- | :--- |
-| **Wing Area & Wing Loading** | `1.97 dm²` · `111.8 g/dm²` (`~220 g` w/ coins) | **`3.64 dm²`** · **`44.4–47.6 g/dm²`** (**`2.5×` lower**, `161.4–173.3 g` PA12) |
-| **CG Balancing** | Required 2–3 coins in nose pocket | **Zero-coin self-balanced as-printed (`SM +7.6% to +8.2%`)** + empty trim bay |
+| **Wing Area & Wing Loading** | `1.97 dm²` · `111.8 g/dm²` (`~220 g` w/ coins) | **`3.64 dm²`** · **`44.0–47.2 g/dm²`** (**`2.5×` lower**, `160.0–171.9 g` PA12) |
+| **CG Balancing** | Required 2–3 coins in nose pocket | **Zero-coin self-balanced as-printed (`SM +7.9% to +8.6%`)** + empty trim bay |
 | **Wing & Tail Structural Toughness** | Thin `1.3–2.0 mm` tails in `90°` blind sockets | **Monotonic thick BWB wings (`5.85 → 4.85 → 3.45 → 2.15 mm`)**, thick `4.10 → 2.55 mm` winglets (THOR) or closed-end sandwiched 60° dovetail dorsal fin (LOKI) |
 | **PA12 SLS Joint Fit** | `0.20–0.25 mm` FDM gap → loose after bead-blast (needed tape shims) | **Bead-blast-calibrated `0.18–0.20 mm` snug airframe joints** (zero tape) + separate **`0.42–0.55 mm`** low-friction catapult tracks |
 | **6-Year-Old Launch Speed** | Hand toss only (`~5.5 m/s` → nose-dive) | **`BIFROST-X1` rubber-band launcher** (`9.3–11.7 m/s` simulated exit speed on `#32` bands) |
@@ -79,9 +79,9 @@ When we ordered and flight-tested our first project ([Valkyrie FSW-300](https://
 | **1-Piece BBox (`L × W × H`)** | `312.0 × 349.5 × 39.6 mm` | `300.9 × 351.9 × 53.4 mm` |
 | **Split-2 Largest Half BBox** | `311.9 × 178.1 × 39.6 mm` | `300.8 × 179.2 × 23.0 mm` *(Separate `05` Fin: `108.6 × 5.4 × 37.2 mm`)* |
 | **Planform Wing Area (`S_ref`)** | `3.636 dm²` | `3.641 dm²` |
-| **RTF PA12 Mass (0 Coins — 1P / Split-2)** | `161.37 g` / `168.90 g` | `166.06 g` / `173.29 g` |
-| **Wing Loading (`W/S` — 1P / Split-2)** | `44.4` / `46.5 g/dm²` (`2.5×` lower than V1) | `45.6` / `47.6 g/dm²` |
-| **As-Printed `CG_X` / Static Margin** | `165.44 mm` (`+7.8%` 1P) / `164.89 mm` (`+8.2%` S2) | `165.79 mm` (`+7.6%` 1P) / `165.12 mm` (`+8.0%` S2) |
+| **RTF PA12 Mass (0 Coins — 1P / Split-2)** | `160.01 g` / `167.54 g` | `164.69 g` / `171.92 g` |
+| **Wing Loading (`W/S` — 1P / Split-2)** | `44.0` / `46.1 g/dm²` (`2.5×` lower than V1) | `45.2` / `47.2 g/dm²` |
+| **As-Printed `CG_X` / Static Margin** | `164.98 mm` (`+8.2%` 1P) / `164.44 mm` (`+8.6%` S2) | `165.33 mm` (`+7.9%` 1P) / `164.69 mm` (`+8.4%` S2) |
 | **Airfoil & Solid Wing Thickness** | Flat-Bottom PW51 (`B=0.0165`) · `5.85 → 4.85 → 3.45 → 2.15 mm` | Same |
 | **Flow-Through Air Ducts** | `2× 5.98 × 11.00 × 194 mm` straight daylight tunnels | Same |
 | **Simulated Trimmed `L/D` / `V_trim`** | `8.19 : 1` / `10.6 m/s` *(3D VLM pre-flight estimate)* | `7.65 : 1` / `10.6 m/s` *(3D VLM pre-flight estimate)* |
@@ -119,10 +119,10 @@ When we ordered and flight-tested our first project ([Valkyrie FSW-300](https://
 
 | Folder | Build Option | Files Included | Largest BBox (mm) | RTF PA12 Mass |
 | :--- | :--- | :--- | :---: | :---: |
-| `airframe/thor_bwb350a_onepiece/` | **THOR-BWB-350A 1-Piece** *(Recommended)* | `thor_bwb350a_airframe_onepiece.stl`, `thor_bwb350a_canopy_white.stl` | `312.0 × 349.5 × 39.6` | `161.37 g` |
-| `airframe/thor_bwb350a_split2/` | **THOR-BWB-350A 2-Piece Split** *(Compact box)* | `01_thor_left_half`, `02_thor_right_half`, `03_thor_belly_joiner`, `04_thor_canopy_white` | `311.9 × 178.1 × 39.6` | `168.90 g` |
-| `airframe/loki_bwb350b_onepiece/` | **LOKI-BWB-350B 1-Piece** (Dorsal + Strakes) | `loki_bwb350b_airframe_onepiece.stl`, `loki_bwb350b_canopy_white.stl` | `300.9 × 351.9 × 53.4` | `166.06 g` |
-| `airframe/loki_bwb350b_split2/` | **LOKI-BWB-350B 2-Piece Split** *(Sandwiched Centered Fin)* | `01_loki_left_half`, `02_loki_right_half`, `03_loki_belly_joiner`, `04_loki_canopy_white`, `05_loki_vertical_fin` | `300.8 × 179.2 × 23.0` | `173.29 g` |
+| `airframe/thor_bwb350a_onepiece/` | **THOR-BWB-350A 1-Piece** *(Recommended)* | `thor_bwb350a_airframe_onepiece.stl`, `thor_bwb350a_canopy_white.stl` | `312.0 × 349.5 × 39.6` | `160.01 g` |
+| `airframe/thor_bwb350a_split2/` | **THOR-BWB-350A 2-Piece Split** *(Compact box)* | `01_thor_left_half`, `02_thor_right_half`, `03_thor_belly_joiner`, `04_thor_canopy_white` | `311.9 × 178.1 × 39.6` | `167.54 g` |
+| `airframe/loki_bwb350b_onepiece/` | **LOKI-BWB-350B 1-Piece** (Dorsal + Strakes) | `loki_bwb350b_airframe_onepiece.stl`, `loki_bwb350b_canopy_white.stl` | `300.9 × 351.9 × 53.4` | `164.69 g` |
+| `airframe/loki_bwb350b_split2/` | **LOKI-BWB-350B 2-Piece Split** *(Sandwiched Centered Fin)* | `01_loki_left_half`, `02_loki_right_half`, `03_loki_belly_joiner`, `04_loki_canopy_white`, `05_loki_vertical_fin` | `300.8 × 179.2 × 23.0` | `171.92 g` |
 | `catapult/` | **`BIFROST-X1` Rev 2.4** (Print `06` ×2) | `01_bifrost_front_rail` .. `08_bifrost_carbine_muzzle_cap` (`0.45 mm` joints, `0.42 mm` shuttle) | `179.6 × 117.0 × 109.5` | `732.9 g` (3-Seg) |
 
 ### B. `01b` JLC3DP FDM Budget Catapult Pack (`01b-jlc3dp-fdm-catapult-budget.zip` — 6 STLs)
